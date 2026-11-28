@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>LimpiaHogar Pro</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary-fixed-variant":"#653e00","primary-container":"#00855d","on-background":"#0b1c30","tertiary-fixed":"#ffddb8","on-primary-fixed-variant":"#005137","outline-variant":"#bccac0","surface-container-lowest":"#ffffff","on-tertiary-container":"#fffbff","on-secondary":"#ffffff","secondary-fixed-dim":"#bec6e0","on-tertiary-fixed":"#2a1700","surface-dim":"#cbdbf5","secondary-container":"#dae2fd","tertiary-container":"#a36700","on-error":"#ffffff","surface-container-high":"#dce9ff","surface-container":"#e5eeff","surface-variant":"#d3e4fe","inverse-primary":"#68dba9","tertiary":"#825100","secondary":"#565e74","surface":"#f8f9ff","secondary-fixed":"#dae2fd","primary-fixed":"#85f8c4","surface-container-highest":"#d3e4fe","background":"#f8f9ff","surface-container-low":"#eff4ff","on-surface-variant":"#3d4a42","inverse-surface":"#213145","outline":"#6d7a72","on-secondary-fixed-variant":"#3f465c","surface-bright":"#f8f9ff","tertiary-fixed-dim":"#ffb95f","surface-tint":"#006c4a","on-tertiary":"#ffffff","on-surface":"#0b1c30","on-primary-fixed":"#002114","primary":"#006948","on-primary":"#ffffff","on-secondary-fixed":"#131b2e","primary-fixed-dim":"#68dba9","inverse-on-surface":"#eaf1ff","on-primary-container":"#f5fff7","error":"#ba1a1a","error-container":"#ffdad6","on-secondary-container":"#5c647a","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-xs":"0.25rem","margin":"1rem","gutter":"1rem","space-xl":"2rem","gutter-mobile":"0.75rem","margin-tablet":"1.5rem","space-lg":"1.5rem","space-md":"1rem"},"fontFamily":{"headline-md":["Plus Jakarta Sans"],"price-display":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"]},"fontSize":{"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"600"}],"price-display":["24px",{"lineHeight":"30px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[22px]">cleaning_services</span></div><div class="flex flex-col"><div class="flex items-center gap-1"><span class="font-headline-sm text-headline-sm text-on-surface leading-none tracking-tight">LimpiaHogar</span><span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-1.5 py-0.5 rounded-full uppercase leading-none tracking-wider">Pro</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Servicios Disponibles</span></div></div><div class="flex items-center gap-2"><button class="min-h-[44px] px-2.5 py-1 rounded-full bg-surface-container-low flex items-center gap-1.5 focus:outline-none" type="button"><span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-md text-label-md text-primary font-bold">En línea</span></button><button aria-label="Notificaciones" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-colors relative" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-error"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-20 bg-surface"><div class="flex flex-col w-full px-gutter pb-6 gap-space-lg">
+<!-- Saludo & Conectividad del Pro -->
+<section class="flex flex-col gap-space-md pt-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Warm and friendly portrait of Rosa, an experienced Peruvian professional home cleaner in Lima, wearing a clean emerald green uniform shirt with a gentle smile, soft natural lighting, tidy hair, bright high-trust demeanor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2ju-Vd1Ib-_vzu9N1GkYDs-28Y3W6EInjgHIyKg8vinCG_kwguR4R0--iCbG4GaqIb8Mxt5Gn1VTyedoUCVksQt70iigIwYC04DHfzYXMbk1PA2NCoKtavfj4mxgTyN_2HxtjO8h2n3TQHyIAHANjUO7lymJKlHdWbPD_509Co49UuLI2s-PXo8KQ6Q0BVW3WU81Y8hh3a1fLXccnhiENKpW49K1PdgDlxHsscZDJ"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-primary-container border-2 border-surface"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<h1 class="font-headline-sm text-headline-sm text-on-surface">¡Hola, Rosa!</h1>
+<span class="text-tertiary material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">shield</span>
+            DNI verificado • Nivel Diamante
+          </p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="w-2 h-2 rounded-full bg-primary mr-1.5 animate-ping"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold">En Vivo</span>
+</div>
+</div>
+<!-- Toggle de Disponibilidad con Microinteracción -->
+<div class="bg-primary/10 rounded-xl p-3.5 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">radio_button_checked</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Conectada para servicios</span>
+<span class="font-body-sm text-body-sm text-primary">Recibiendo turnos con prioridad</span>
+</div>
+</div>
+<button aria-label="Cambiar disponibilidad" class="w-13 h-7 w-12 bg-primary rounded-full p-1 flex items-center transition-colors" id="statusToggle" type="button">
+<div class="w-5 h-5 rounded-full bg-surface shadow-md transform translate-x-5 transition-transform" id="toggleDot"></div>
+</button>
+</div>
+</section>
+<!-- Métricas Rápidas del Día -->
+<section class="grid grid-cols-3 gap-2">
+<!-- Ganancias -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hoy</span>
+<span class="material-symbols-outlined text-[16px] text-primary">payments</span>
+</div>
+<div class="mt-2">
+<span class="font-price-display text-headline-sm text-primary block">S/ 96.00</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Ganancias</span>
+</div>
+</div>
+<!-- Turnos -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Labor</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">task_alt</span>
+</div>
+<div class="mt-2">
+<span class="font-headline-sm text-headline-sm text-on-surface block">2 turnos</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Completados</span>
+</div>
+</div>
+<!-- Calificación -->
+<div class="bg-surface-container-lowest rounded-xl p-3 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Reputación</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="mt-2">
+<span class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-0.5">
+          4.96
+          <span class="material-symbols-outlined text-[14px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">128 reseñas</span>
+</div>
+</div>
+</section>
+<!-- Filtro Rápido por Distritos -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Distritos preferidos</span>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-0.5 cursor-pointer">
+<span class="material-symbols-outlined text-[14px]">tune</span> Personalizar
+      </span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 -mx-gutter px-gutter">
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm" type="button">
+        Miraflores
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+        San Isidro
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+        Surco
+      </button>
+<button class="shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+        San Borja
+      </button>
+<button class="shrink-0 px-3 py-1.5 rounded-full bg-surface-variant/50 text-on-surface-variant font-label-md text-label-md flex items-center gap-1" type="button">
+<span>Ver todos</span>
+<span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+</div>
+</section>
+<!-- Solicitudes de Turnos en Tiempo Real -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Turnos en vivo</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">3 cercanos</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary animate-spin">sync</span> Actualizando
+      </span>
+</div>
+<!-- TARJETA 1 (Destacada / Nueva Solicitud) -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-md flex flex-col gap-3 relative overflow-hidden">
+<!-- Acento lateral y ribbon -->
+<div class="absolute top-0 left-0 bottom-0 w-1.5 bg-primary"></div>
+<div class="flex items-center justify-between pl-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">bolt</span> Nueva solicitud directa
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary">near_me</span> a 1.8 km
+        </span>
+</div>
+<div class="flex flex-col pl-1 gap-1">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Limpieza Profunda de Cocina y Baños</h2>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+<span>Miraflores • Av. José Pardo (cerca a Parque Kennedy)</span>
+</div>
+</div>
+<!-- Resumen de Pago y Duración -->
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pago neto garantizado</span>
+<div class="flex items-baseline gap-1">
+<span class="font-price-display text-price-display text-primary font-bold">S/ 102.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 4.5 hrs</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Inicio solicitado</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary">schedule</span> Hoy 2:30 PM
+          </span>
+</div>
+</div>
+<!-- Confianza & Seguridad del Cliente -->
+<div class="flex flex-wrap items-center gap-1.5 pl-1">
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+<span>Cliente verificado: Claudia V.</span>
+<span class="flex items-center text-tertiary font-bold ml-1">
+            4.9 <span class="material-symbols-outlined text-[12px] ml-0.5" style="font-variation-settings: 'FILL' 1;">star</span>
+</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary">pets</span>
+<span>1 mascota amigable (perro chico)</span>
+</div>
+</div>
+<!-- Botones de Acción -->
+<div class="grid grid-cols-5 gap-2 pt-1 pl-1">
+<button class="col-span-2 min-h-[48px] rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-1 active:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>Revisar</span>
+</button>
+<button class="col-span-3 min-h-[48px] rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center justify-center gap-1.5 active:bg-primary-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[19px]">check_circle</span>
+<span>Aceptar turno</span>
+</button>
+</div>
+</article>
+<!-- TARJETA 2: Limpieza Estándar + Planchado -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-primary">iron</span> Turno matutino programado
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">location_away</span> a 3.2 km
+        </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Limpieza Estándar + Planchado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">location_on</span>
+          San Isidro • Calle Los Conquistadores
+        </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pago neto</span>
+<div class="flex items-baseline gap-1">
+<span class="font-price-display text-price-display text-primary font-bold">S/ 85.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 4 hrs</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fecha &amp; Hora</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">calendar_today</span> Mañana 8:00 AM
+          </span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-primary">check</span> Insumos provistos por el hogar
+        </div>
+<div class="flex items-center gap-2">
+<button class="min-h-[42px] px-3.5 rounded-xl bg-surface-container text-on-surface font-label-md text-label-md active:bg-surface-container-high transition-colors" type="button">
+            Ver
+          </button>
+<button class="min-h-[42px] px-4 rounded-xl bg-primary text-on-primary font-label-md text-label-md shadow-sm active:bg-primary-container transition-colors" type="button">
+            Aceptar
+          </button>
+</div>
+</div>
+</article>
+<!-- TARJETA 3: Mantenimiento de Departamento -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3 opacity-95">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-tertiary">event_upcoming</span> Reserva anticipada
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">directions_walk</span> a 4.1 km
+        </span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Mantenimiento de Departamento</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">location_on</span>
+          Surco • Chacarilla del Estanque
+        </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pago neto</span>
+<div class="flex items-baseline gap-1">
+<span class="font-price-display text-price-display text-primary font-bold">S/ 70.00</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 3 hrs</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Programado</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">calendar_today</span> Jueves 9:00 AM
+          </span>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">apartment</span> Depto. 90m² • 2 dorms
+        </span>
+<div class="flex items-center gap-2">
+<button class="min-h-[42px] px-3.5 rounded-xl bg-surface-container text-on-surface font-label-md text-label-md active:bg-surface-container-high transition-colors" type="button">
+            Ver
+          </button>
+<button class="min-h-[42px] px-4 rounded-xl bg-primary text-on-primary font-label-md text-label-md shadow-sm active:bg-primary-container transition-colors" type="button">
+            Aceptar
+          </button>
+</div>
+</div>
+</article>
+</section>
+<!-- Soporte & Beneficios de Seguridad para la Pro -->
+<section class="flex flex-col gap-space-sm pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">health_and_safety</span>
+<h3 class="font-label-lg text-label-lg text-on-surface">Protección activa para ti</h3>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Beneficio 1: Seguro Rimac -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/15 text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">health_and_safety</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">Seguro contra Accidentes Rímac</span>
+<span class="font-label-sm text-[10px] text-primary bg-primary/10 px-2 py-0.5 rounded-full font-bold">ACTIVO</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant leading-snug mt-0.5">
+            Cobertura médica completa desde tu partida hasta el fin del turno.
+          </p>
+</div>
+</div>
+<!-- Beneficio 2: Soporte 24/7 en ruta -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">Soporte y Monitoreo 24/7</span>
+<button class="text-error font-label-sm text-[11px] font-bold flex items-center gap-0.5 hover:underline" type="button">
+<span class="material-symbols-outlined text-[13px]">call</span> SOS Ruta
+            </button>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant leading-snug mt-0.5">
+            Botón de pánico y asistencia por WhatsApp con nuestro equipo local en Lima.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Microinteracción Script -->
+<script>
+    (function() {
+      const toggle = document.getElementById('statusToggle');
+      const dot = document.getElementById('toggleDot');
+      let isOnline = true;
+
+      if (toggle && dot) {
+        toggle.addEventListener('click', function() {
+          isOnline = !isOnline;
+          if (isOnline) {
+            toggle.classList.remove('bg-secondary');
+            toggle.classList.add('bg-primary');
+            dot.classList.remove('translate-x-0');
+            dot.classList.add('translate-x-5');
+          } else {
+            toggle.classList.remove('bg-primary');
+            toggle.classList.add('bg-secondary');
+            dot.classList.remove('translate-x-5');
+            dot.classList.add('translate-x-0');
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_16px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-gutter"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 transition-colors text-primary font-bold" data-path="servicios-disponibles" href="#"><span class="material-symbols-outlined text-[22px]">work_outline</span><span class="font-label-sm text-label-sm mt-0.5">Servicios</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 text-on-surface-variant hover:text-on-surface transition-colors" data-path="agenda" href="#"><span class="material-symbols-outlined text-[22px]">calendar_today</span><span class="font-label-sm text-label-sm mt-0.5">Agenda</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 text-on-surface-variant hover:text-on-surface transition-colors" data-path="ganancias" href="#"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Ganancias</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-2 text-on-surface-variant hover:text-on-surface transition-colors" data-path="mi-cuenta" href="#"><span class="material-symbols-outlined text-[22px]">badge</span><span class="font-label-sm text-label-sm mt-0.5">Mi Cuenta</span></a></div></nav></body></html>

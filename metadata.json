@@ -1,0 +1,6 @@
+{
+  "name": "LimpiaHogar",
+  "description": "Plataforma de servicios confiables de limpieza del hogar en Lima, Perú, con especialistas verificados y modo Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

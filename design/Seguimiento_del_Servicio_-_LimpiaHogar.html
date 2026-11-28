@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>LimpiaHogar</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline": "#6d7a72", "tertiary-container": "#a36700", "surface-variant": "#d3e4fe", "tertiary-fixed": "#ffddb8", "outline-variant": "#bccac0", "on-tertiary-fixed": "#2a1700", "primary-fixed-dim": "#68dba9", "on-tertiary-fixed-variant": "#653e00", "surface-bright": "#f8f9ff", "on-tertiary-container": "#fffbff", "on-error": "#ffffff", "surface-tint": "#006c4a", "error": "#ba1a1a", "tertiary": "#825100", "background": "#f8f9ff", "on-tertiary": "#ffffff", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#3f465c", "secondary": "#565e74", "primary-fixed": "#85f8c4", "surface-container-low": "#eff4ff", "error-container": "#ffdad6", "on-error-container": "#93000a", "secondary-container": "#dae2fd", "on-primary-fixed-variant": "#005137", "primary-container": "#00855d", "inverse-on-surface": "#eaf1ff", "on-primary-fixed": "#002114", "on-surface": "#0b1c30", "surface": "#f8f9ff", "on-surface-variant": "#3d4a42", "on-primary-container": "#f5fff7", "surface-container": "#e5eeff", "on-secondary-fixed": "#131b2e", "secondary-fixed": "#dae2fd", "inverse-surface": "#213145", "secondary-fixed-dim": "#bec6e0", "on-primary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-dim": "#cbdbf5", "inverse-primary": "#68dba9", "primary": "#006948", "on-background": "#0b1c30", "on-secondary-container": "#5c647a", "surface-container-high": "#dce9ff", "surface-container-highest": "#d3e4fe", "tertiary-fixed-dim": "#ffb95f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "2rem", "gutter-mobile": "0.75rem", "space-xs": "0.25rem", "space-md": "1rem", "margin-tablet": "1.5rem", "space-lg": "1.5rem", "gutter": "1rem", "space-sm": "0.5rem", "margin": "1rem" }, "fontFamily": { "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "price-display": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"] }, "fontSize": { "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "price-display": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="LimpiaHogar Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrAZ5LxC9KoynZHE9DqKAJLb93RwVtq8rMN-ekU_S3IP8Zeq3RCFPOr-0RXETyv_HF0RdCK7FjlDtozWFipslBt6KCyNeeY9Pb3qhOb6HKcibQluq0cCT1aOJzVnusZUIZcEUhSOlR_bsmm6Qu7j17m7CxIJ2LGRVQB33lpjzxOdyFmj8kBTCWuqtSqgiAAX5_GidstdmtyzrXo4q1YuaLxTRrfPIX0fKUYdPPpq8Z0HMw"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><span class="font-label-lg text-label-lg text-on-surface truncate">Miraflores, Lima</span><span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span></div><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Reservas</span></div></div><div class="flex items-center gap-space-sm shrink-0"><button aria-label="Notificaciones" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><button aria-label="Perfil de usuario" class="w-11 h-11 flex items-center justify-center rounded-full focus:outline-none"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhIc4lm6bGhi2VU_Uj_QfYe3JU7uaYUZm3pE4qTwWyh7gDjNlk1ZlUdWPxlkRiqNWeacPini6B5ubAKSksmjZG1P9WNV6txIRqUeLrtCrKszzPn7-N1EhVgBAmaSIJ-B_xN3gEZ3pxPQwlhWwyKo5zVGhaEqIZQeNUSLe8Y-O6gP4naLvQR48x1IOKbdixjN_sbUU_O5zSbscwoQe4wkowdXffAU83Q4IWh83hE19Q"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full px-margin pb-10 space-y-space-md">
+<!-- Status & ETA Hero Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col space-y-space-md relative overflow-hidden">
+<!-- Live indicator ribbon -->
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-md text-label-md">En camino al domicilio</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>Llegada aprox.</span>
+</div>
+</div>
+<!-- ETA Big Headline Display -->
+<div class="flex items-baseline justify-between pt-1">
+<div>
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">08:45 AM</p>
+<p class="font-body-md text-body-md text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">directions_walk</span>
+          En aproximadamente 18 minutos
+        </p>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">electric_moped</span>
+</div>
+</div>
+<!-- Step Progress Tracker -->
+<div class="pt-2">
+<div class="grid grid-cols-4 gap-1 relative">
+<!-- Progress Steps -->
+<div class="flex flex-col items-center text-center space-y-1">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Confirmado</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-1">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center ring-4 ring-primary-fixed-dim/30 shadow-sm">
+<span class="material-symbols-outlined text-[16px] animate-pulse">navigation</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">En camino</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-1">
+<div class="w-8 h-8 rounded-full bg-surface-container text-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">cleaning_services</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">En curso</span>
+</div>
+<div class="flex flex-col items-center text-center space-y-1">
+<div class="w-8 h-8 rounded-full bg-surface-container text-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">task_alt</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Finalizado</span>
+</div>
+</div>
+<!-- Linear Connecting Bar -->
+<div class="w-full bg-surface-container h-1.5 rounded-full mt-2 overflow-hidden flex">
+<div class="bg-primary w-2/5 h-full rounded-full transition-all duration-700"></div>
+</div>
+</div>
+</div>
+<!-- Safety OTP PIN Box -->
+<div class="w-full bg-tertiary-fixed text-on-tertiary-fixed rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary text-[22px]">verified_user</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant uppercase tracking-wider">Código de Ingreso Seguro</span>
+<button class="text-tertiary font-label-md text-label-md flex items-center gap-0.5 hover:underline" id="copyPinBtn">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>Copiar</span>
+</button>
+</div>
+<div class="my-1.5 flex items-center gap-2">
+<span class="font-price-display text-price-display tracking-widest text-on-tertiary-fixed bg-surface-container-lowest/80 px-3 py-1 rounded-lg shadow-inner">#4829</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">PIN Verificador</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed leading-tight">
+          Pídele este código exacto a Rosa en la puerta o conserjería antes de permitir el ingreso para garantizar que es tu especialista acreditada.
+        </p>
+</div>
+</div>
+</div>
+<!-- Map / Proximity Visualizer -->
+<div class="w-full bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="p-space-sm bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="material-symbols-outlined text-primary text-[20px]">near_me</span>
+<span class="font-label-md text-label-md text-on-surface truncate">Destino: Av. Larco 743, Miraflores</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded text-on-surface-variant shrink-0">GPS Activo</span>
+</div>
+<!-- Real-time Stylized Map Container -->
+<div class="w-full h-48 bg-cover bg-center relative" data-location="Av. Larco 743, Miraflores, Lima, Peru" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7ta-2S6C5uwMyBcu8oUsTnI7mKGdjzt6_s48SJdy4Fy7mE4U0Uv64n9b1J-a5PHga8ITMCsrYTKWVA0eK4RqNfI2UjieUqrSjrpxZ9VNoJyzOENk4r7-C2CAbopshsQnzTW6DA9fxGd08DIJUR1w5QPQKmTuz5TP0VCzd3018MK1RMlz9_LH0FtHWoh-KQDBqO1ASOaLJaWWpX7J6WL_1IkJRyrH0TMtxlzNDH8fo')">
+<!-- Ambient overlay gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<!-- Pin overlay representation -->
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-lg p-2 shadow-md flex items-center gap-2 max-w-[85%]">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">home_pin</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">Tu Domicilio</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Depto. 402 - Timbre 4B</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Specialist Profile Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-md">
+<div class="relative shrink-0">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm" data-alt="Warm and professional portrait of Rosa Huaman, a cheerful Peruvian female cleaning specialist in a neat emerald-green uniform with hair neatly tied back, smiling warmly in a bright, modern Lima interior setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAUGP6ChlKVsZMWVARbGwPsC75nGWACLKg32MIK8ZeQPwtzTr5jy-dYymkzP0Z8CnTc2ZWZrTAofi_2jcRqpkFmcNBQ9fI_h4NG5jfSlJ9Pm-r71MyxIlBlhaNJAbqBAY1No7HSamAQUwKYBCIWhzZ2Q9UfbMUTSXpW36vOuzZ_SQhxYykmdrSBPPCnxnFWNYNmr9o8URTLBrpWsZxCJrfrGE2JO2RyVkbGaokG4F_"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-primary-fixed-dim ring-2 ring-surface-container-lowest flex items-center justify-center">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">Rosa Huamán</h2>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;" title="Identidad Verificada">verified</span>
+</div>
+<div class="flex items-center gap-2 mt-0.5">
+<div class="flex items-center gap-0.5 bg-surface-container px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-tertiary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.96</span>
+<span class="font-body-sm text-body-sm text-outline">(184)</span>
+</div>
+<span class="text-outline text-[12px]">•</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Certificada DNI</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-outline">directions_subway</span>
+<span>Metropolitano + Caminando</span>
+</p>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<a class="h-11 bg-surface-container hover:bg-surface-container-high active:bg-surface-variant text-on-surface font-label-md text-label-md rounded-xl flex items-center justify-center gap-2 transition-colors" href="tel:+51987654321">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+<span>Llamada segura</span>
+</a>
+<button class="h-11 bg-primary text-on-primary hover:bg-primary-container active:scale-[0.98] font-label-md text-label-md rounded-xl flex items-center justify-center gap-2 transition-all shadow-sm" id="openChatBtn">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat en vivo</span>
+</button>
+</div>
+</div>
+<!-- Booking Summary Accordion Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">Resumen de la Reserva</span>
+<span class="font-label-sm text-label-sm bg-primary-fixed/60 text-on-primary-fixed-variant px-2 py-0.5 rounded-full font-bold">#LH-84920</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm space-y-2">
+<div class="flex items-start justify-between">
+<div>
+<p class="font-label-md text-label-md text-on-surface">Limpieza Integral Doméstica</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Duración: 4 horas programadas</p>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold">S/ 101.00</span>
+</div>
+<div class="flex items-center justify-between pt-1 border-t-0">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-body-sm text-body-sm">8:00 AM - 12:00 PM</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container px-2 py-0.5 rounded">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Pagado con Yape</span>
+</div>
+</div>
+</div>
+<!-- Micro-check inclusions -->
+<div class="flex items-center gap-space-md pt-1">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[16px]">task_alt</span>
+<span class="font-body-sm text-body-sm">Productos ecológicos</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[16px]">shield</span>
+<span class="font-body-sm text-body-sm">Seguro de daños S/ 5,000</span>
+</div>
+</div>
+</div>
+<!-- Safety & Escalation Actions -->
+<div class="w-full space-y-2.5 pt-1">
+<div class="flex items-center justify-between gap-space-sm">
+<!-- SOS Support Button -->
+<button class="flex-1 h-12 bg-error-container text-on-error-container rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:opacity-95 active:scale-[0.98] transition-all" id="sosBtn">
+<span class="material-symbols-outlined text-error text-[20px]">emergency</span>
+<span>Asistencia SOS 24/7</span>
+</button>
+<!-- Reschedule / Issue Button -->
+<button class="flex-1 h-12 bg-surface-container text-on-surface-variant rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors" id="reportIssueBtn">
+<span class="material-symbols-outlined text-[20px]">report_problem</span>
+<span>Reprogramar / Ayuda</span>
+</button>
+</div>
+<!-- Assurance banner -->
+<p class="font-body-sm text-body-sm text-center text-outline px-4">
+      Tu tranquilidad es nuestra prioridad. Cada servicio está monitoreado satelitalmente por la central de operaciones de LimpiaHogar Perú.
+    </p>
+</div>
+<!-- Interactive Feedback Toast Container -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-inverse-surface text-inverse-on-surface py-2.5 px-4 rounded-xl shadow-xl flex items-center justify-between transition-all duration-300 transform translate-y-24 opacity-0 pointer-events-none z-50" id="toastNotification">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">check_circle</span>
+<span class="font-body-sm text-body-sm" id="toastMessage">Acción completada</span>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const copyBtn = document.getElementById('copyPinBtn');
+    const toast = document.getElementById('toastNotification');
+    const toastMsg = document.getElementById('toastMessage');
+    const sosBtn = document.getElementById('sosBtn');
+    const openChatBtn = document.getElementById('openChatBtn');
+    const reportIssueBtn = document.getElementById('reportIssueBtn');
+
+    function showToast(message) {
+      if (!toast) return;
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      
+      setTimeout(function() {
+        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2800);
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function() {
+        navigator.clipboard?.writeText('4829').then(function() {
+          showToast('Código PIN #4829 copiado');
+        }).catch(function() {
+          showToast('PIN #4829 listo para compartir');
+        });
+      });
+    }
+
+    if (sosBtn) {
+      sosBtn.addEventListener('click', function() {
+        showToast('Conectando con la Central de Seguridad LimpiaHogar...');
+      });
+    }
+
+    if (openChatBtn) {
+      openChatBtn.addEventListener('click', function() {
+        showToast('Abriendo canal seguro con Rosa...');
+      });
+    }
+
+    if (reportIssueBtn) {
+      reportIssueBtn.addEventListener('click', function() {
+        showToast('Cargando opciones de reprogramación...');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md"><div class="h-16 px-gutter-mobile flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="buscar-profesionales" href="#"><span class="material-symbols-outlined text-[24px]">group_search</span><span class="font-label-sm text-label-sm">Profesionales</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] transition-colors gap-0.5 text-primary font-label-md" data-path="reservas" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm">Reservas</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="mi-perfil" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm">Mi Perfil</span></a></div></nav></body></html>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>LimpiaHogar</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline": "#6d7a72", "tertiary-container": "#a36700", "surface-variant": "#d3e4fe", "tertiary-fixed": "#ffddb8", "outline-variant": "#bccac0", "on-tertiary-fixed": "#2a1700", "primary-fixed-dim": "#68dba9", "on-tertiary-fixed-variant": "#653e00", "surface-bright": "#f8f9ff", "on-tertiary-container": "#fffbff", "on-error": "#ffffff", "surface-tint": "#006c4a", "error": "#ba1a1a", "tertiary": "#825100", "background": "#f8f9ff", "on-tertiary": "#ffffff", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#3f465c", "secondary": "#565e74", "primary-fixed": "#85f8c4", "surface-container-low": "#eff4ff", "error-container": "#ffdad6", "on-error-container": "#93000a", "secondary-container": "#dae2fd", "on-primary-fixed-variant": "#005137", "primary-container": "#00855d", "inverse-on-surface": "#eaf1ff", "on-primary-fixed": "#002114", "on-surface": "#0b1c30", "surface": "#f8f9ff", "on-surface-variant": "#3d4a42", "on-primary-container": "#f5fff7", "surface-container": "#e5eeff", "on-secondary-fixed": "#131b2e", "secondary-fixed": "#dae2fd", "inverse-surface": "#213145", "secondary-fixed-dim": "#bec6e0", "on-primary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-dim": "#cbdbf5", "inverse-primary": "#68dba9", "primary": "#006948", "on-background": "#0b1c30", "on-secondary-container": "#5c647a", "surface-container-high": "#dce9ff", "surface-container-highest": "#d3e4fe", "tertiary-fixed-dim": "#ffb95f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "2rem", "gutter-mobile": "0.75rem", "space-xs": "0.25rem", "space-md": "1rem", "margin-tablet": "1.5rem", "space-lg": "1.5rem", "gutter": "1rem", "space-sm": "0.5rem", "margin": "1rem" }, "fontFamily": { "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "price-display": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"] }, "fontSize": { "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "price-display": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="LimpiaHogar Logo" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrAZ5LxC9KoynZHE9DqKAJLb93RwVtq8rMN-ekU_S3IP8Zeq3RCFPOr-0RXETyv_HF0RdCK7FjlDtozWFipslBt6KCyNeeY9Pb3qhOb6HKcibQluq0cCT1aOJzVnusZUIZcEUhSOlR_bsmm6Qu7j17m7CxIJ2LGRVQB33lpjzxOdyFmj8kBTCWuqtSqgiAAX5_GidstdmtyzrXo4q1YuaLxTRrfPIX0fKUYdPPpq8Z0HMw"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><span class="font-label-lg text-label-lg text-on-surface truncate">Miraflores, Lima</span><span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span></div><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Inicio</span></div></div><div class="flex items-center gap-space-sm shrink-0"><button aria-label="Notificaciones" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><button aria-label="Perfil de usuario" class="w-11 h-11 flex items-center justify-center rounded-full focus:outline-none"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhIc4lm6bGhi2VU_Uj_QfYe3JU7uaYUZm3pE4qTwWyh7gDjNlk1ZlUdWPxlkRiqNWeacPini6B5ubAKSksmjZG1P9WNV6txIRqUeLrtCrKszzPn7-N1EhVgBAmaSIJ-B_xN3gEZ3pxPQwlhWwyKo5zVGhaEqIZQeNUSLe8Y-O6gP4naLvQR48x1IOKbdixjN_sbUU_O5zSbscwoQe4wkowdXffAU83Q4IWh83hE19Q"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-8">
+<!-- 1. Saludo, Ubicación actual y Selector de Distritos -->
+<section class="px-margin pt-2 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col min-w-0">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight flex items-center gap-1.5">
+          Hola, Mariana <span class="inline-block animate-bounce text-xl">👋</span>
+</span>
+<div class="flex items-center gap-1 text-on-surface-variant mt-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]">near_me</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface truncate">Av. Larco 743, Dpto 502</span>
+<button class="flex items-center text-primary ml-0.5 active:opacity-70" id="open-address-btn">
+<span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span>
+</button>
+</div>
+</div>
+<div class="bg-primary-fixed/40 px-2.5 py-1.5 rounded-full flex items-center gap-1.5 self-start shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant uppercase">Lima Segura</span>
+</div>
+</div>
+<!-- Chips de Distritos Cercanos -->
+<div class="flex gap-2 overflow-x-auto no-scrollbar py-1 mt-1 -mx-margin px-margin">
+<button class="bg-primary text-on-primary px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1 shrink-0 shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[16px]">check</span> Miraflores
+      </button>
+<button class="bg-surface-container text-on-surface-variant px-3.5 py-1.5 rounded-full font-label-md text-label-md shrink-0 active:bg-surface-container-high transition-colors">
+        San Isidro
+      </button>
+<button class="bg-surface-container text-on-surface-variant px-3.5 py-1.5 rounded-full font-label-md text-label-md shrink-0 active:bg-surface-container-high transition-colors">
+        Surco
+      </button>
+<button class="bg-surface-container text-on-surface-variant px-3.5 py-1.5 rounded-full font-label-md text-label-md shrink-0 active:bg-surface-container-high transition-colors">
+        San Borja
+      </button>
+<button class="bg-surface-container text-on-surface-variant px-3.5 py-1.5 rounded-full font-label-md text-label-md shrink-0 active:bg-surface-container-high transition-colors">
+        Barranco
+      </button>
+<button class="bg-surface-container text-on-surface-variant px-3.5 py-1.5 rounded-full font-label-md text-label-md shrink-0 active:bg-surface-container-high transition-colors">
+        Jesús María
+      </button>
+</div>
+</section>
+<!-- 2. Barra de Búsqueda Rápida + Filtros -->
+<section class="px-margin mt-space-md">
+<div class="flex items-center gap-2">
+<div class="flex-1 bg-surface-container-lowest shadow-sm rounded-xl px-3.5 py-2.5 flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[22px]">search</span>
+<input class="bg-transparent border-none outline-none font-body-md text-body-md text-on-surface w-full placeholder:text-outline" placeholder="Buscar por servicio o especialista..." type="text"/>
+</div>
+<button class="bg-surface-container-high text-on-surface w-11 h-11 rounded-xl flex items-center justify-center shrink-0 shadow-sm active:bg-surface-container-highest transition-colors" id="filter-btn">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+<!-- Quick filter tags -->
+<div class="flex items-center gap-2 mt-2.5 overflow-x-auto no-scrollbar">
+<span class="font-label-sm text-label-sm text-outline shrink-0">Populares:</span>
+<span class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-1 rounded-lg shrink-0 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-tertiary">verified_user</span> DNI PNP 100%
+      </span>
+<span class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-1 rounded-lg shrink-0 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-tertiary">star</span> 4.8+ estrellas
+      </span>
+<span class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-1 rounded-lg shrink-0 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-primary">bolt</span> Hoy mismo
+      </span>
+</div>
+</section>
+<!-- 3. Banner Garantía LimpiaHogar -->
+<section class="px-margin mt-space-lg">
+<div class="bg-gradient-to-r from-primary via-primary-container to-surface-tint rounded-2xl p-4 text-on-primary shadow-md relative overflow-hidden">
+<!-- Decorative background wave ring -->
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-white/10 pointer-events-none"></div>
+<div class="absolute right-12 top-2 w-16 h-16 rounded-full bg-white/5 pointer-events-none"></div>
+<div class="relative z-10 flex gap-3.5 items-start">
+<div class="w-11 h-11 rounded-xl bg-white/20 backdrop-blur-md flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px] text-primary-fixed">verified</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight">Garantía de Confianza</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-1.5 py-0.5 rounded-full uppercase">Oficial</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container mt-1 opacity-95">
+            100% profesionales verificadas con antecedentes penales y policiales ante la <strong>PNP</strong>. Tu tranquilidad y tu hogar en manos expertas.
+          </p>
+<div class="flex items-center gap-3 mt-3">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">security</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">Seguro S/ 10,000</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">sentiment_very_satisfied</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">Re-limpieza gratis</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Categorías de Servicios -->
+<section class="mt-space-lg flex flex-col">
+<div class="px-margin flex items-center justify-between mb-2.5">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Servicios para tu hogar</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tarifas transparentes por hora</p>
+</div>
+<button class="font-label-md text-label-md text-primary active:opacity-70">Ver todos</button>
+</div>
+<!-- Carrusel Horizontal -->
+<div class="flex gap-3 overflow-x-auto no-scrollbar px-margin py-1">
+<!-- Item 1: Estándar -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col justify-between active:scale-[0.98] transition-transform">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed/50 flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[26px]">cleaning_services</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block leading-tight">Limpieza Estándar</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 block">Por horas / rutinas</span>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low rounded-lg p-1.5 flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-outline">Desde</span>
+<span class="font-label-md text-label-md text-primary font-bold">S/ 18<span class="font-body-sm text-body-sm text-outline">/h</span></span>
+</div>
+</div>
+<!-- Item 2: Profunda -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col justify-between active:scale-[0.98] transition-transform">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-secondary mb-3">
+<span class="material-symbols-outlined text-[26px]">sanitizer</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block leading-tight">Limpieza Profunda</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 block">Cocina, sarro y vidrios</span>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low rounded-lg p-1.5 flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-outline">Desde</span>
+<span class="font-label-md text-label-md text-primary font-bold">S/ 25<span class="font-body-sm text-body-sm text-outline">/h</span></span>
+</div>
+</div>
+<!-- Item 3: Planchado & Ropa -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col justify-between active:scale-[0.98] transition-transform">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary mb-3">
+<span class="material-symbols-outlined text-[26px]">iron</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block leading-tight">Planchado &amp; Ropa</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 block">Lavandería y orden</span>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low rounded-lg p-1.5 flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-outline">Desde</span>
+<span class="font-label-md text-label-md text-primary font-bold">S/ 20<span class="font-body-sm text-body-sm text-outline">/h</span></span>
+</div>
+</div>
+<!-- Item 4: Post-Mudanza -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col justify-between active:scale-[0.98] transition-transform">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface mb-3">
+<span class="material-symbols-outlined text-[26px]">local_shipping</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block leading-tight">Post-Mudanza</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 block">Desinfección total</span>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low rounded-lg p-1.5 flex items-baseline justify-between">
+<span class="font-label-sm text-label-sm text-outline">Desde</span>
+<span class="font-label-md text-label-md text-primary font-bold">S/ 30<span class="font-body-sm text-body-sm text-outline">/h</span></span>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Especialistas Verificados Cerca de Ti -->
+<section class="px-margin mt-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Especialistas cerca de ti</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Disponibles en Miraflores y distritos vecinos</p>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span class="font-label-md text-label-md">Filtrar</span>
+</div>
+</div>
+<!-- Especialista 1: Rosa Huamán -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex gap-3">
+<!-- Avatar con indicador disponible -->
+<div class="relative shrink-0 w-16 h-16">
+<img class="w-16 h-16 rounded-full object-cover shadow-inner" data-alt="A warm, professional portrait of a 42-year-old Peruvian domestic cleaning specialist named Rosa, wearing a neat emerald-green collared work apron, smiling warmly against a bright, tidy Lima home interior with soft natural morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfcCFzRQyw-F6Sj4SffkJTMLB-wiqehTYOhjgxvSehhXmJSrFW9ADXNmRZOIFe8Zti9yYOj0B-pahenH-OksPYD8daikqZ73P2z5nnC9CVCKYlUgw6F1gX9XELSWmcAjTP-fZcaduz6RBxi11k4VJWLJb7dyC4KiXcYvF5AOlDXyRWVu1qHQjyF3fjkdK2gzFm2te5WC--pnF8hepGSk4Su0nZV45zp0LjM-keyT9U"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 bg-primary-fixed-dim rounded-full border-2 border-white" title="Disponible hoy"></span>
+</div>
+<!-- Info principal -->
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Rosa Huamán</h3>
+<span class="font-price-display text-price-display text-primary whitespace-nowrap">S/ 24<span class="font-body-sm text-body-sm text-outline font-normal">/h</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Especialista en Limpieza Profunda</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="material-symbols-outlined text-[18px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.98</span>
+<span class="font-body-sm text-body-sm text-outline">(184 servicios)</span>
+<span class="text-outline text-xs">•</span>
+<span class="font-body-sm text-body-sm text-outline">Miraflores (1.2 km)</span>
+</div>
+</div>
+</div>
+<!-- Insignias de confianza -->
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-tertiary-fixed/40 text-on-tertiary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">verified_user</span> DNI PNP Validado
+        </span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">eco</span> Productos Eco-Friendly
+        </span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+          ⚡ Disponible hoy 3:00 PM
+        </span>
+</div>
+<!-- Reseña destacada pequeña -->
+<div class="bg-surface-container-low p-2.5 rounded-xl flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0">format_quote</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Impecable. Dejó la cocina y baños como nuevos, súper puntual y de total confianza."</p>
+</div>
+<!-- Botón de acción -->
+<div class="flex gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded-xl font-label-lg text-label-lg shadow-sm active:bg-primary-container transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span> Reservar con Rosa
+        </button>
+<button class="w-11 h-11 bg-surface-container text-on-surface-variant rounded-xl flex items-center justify-center shrink-0 active:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+</div>
+</div>
+<!-- Especialista 2: María Elena Quispe -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex gap-3">
+<!-- Avatar -->
+<div class="relative shrink-0 w-16 h-16">
+<img class="w-16 h-16 rounded-full object-cover shadow-inner" data-alt="Close up photograph of María Elena, a 36-year-old friendly Peruvian home professional with tied black hair, a clean teal work polo, posing kindly in a modern bright Lima apartment kitchen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB7jEkNrSasPboG1xYSY_y__e20ZmjhcDkkGoTHEIUhm87OPVKSkThgjgvR_DRvCs6YSWySK2LcOlniqRq7vXdVIWMzlFC3rViGJswdlgMfHid50BznUP3wg2DB9q5KIzJY0CepmCaaAMlOB8BQLRztjf1kXnSHAA4pI7yzdc1klegKWvfYRA5fln9ZvTzXskr00-b4Mvgi4c3efOsfQAG3uP-Sh0VEhu2_TeXKsqB"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 bg-primary-fixed-dim rounded-full border-2 border-white" title="Disponible"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">María Elena Quispe</h3>
+<span class="font-price-display text-price-display text-primary whitespace-nowrap">S/ 22<span class="font-body-sm text-body-sm text-outline font-normal">/h</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Especialista en Departamentos &amp; Mascotas</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="material-symbols-outlined text-[18px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.90</span>
+<span class="font-body-sm text-body-sm text-outline">(128 servicios)</span>
+<span class="text-outline text-xs">•</span>
+<span class="font-body-sm text-body-sm text-outline">San Isidro (2.1 km)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-tertiary-fixed/40 text-on-tertiary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">verified_user</span> DNI PNP Validado
+        </span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">pets</span> Pet Friendly
+        </span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+          Mañana desde las 8:00 AM
+        </span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-xl flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0">format_quote</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">"Trató con mucho cariño a mi perrito y dejó mi dpto en San Isidro oliendo delicioso."</p>
+</div>
+<div class="flex gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded-xl font-label-lg text-label-lg shadow-sm active:bg-primary-container transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span> Reservar con María
+        </button>
+<button class="w-11 h-11 bg-surface-container text-on-surface-variant rounded-xl flex items-center justify-center shrink-0 active:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+</div>
+</div>
+<!-- Especialista 3: Carmen Flores -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex gap-3">
+<!-- Avatar -->
+<div class="relative shrink-0 w-16 h-16">
+<img class="w-16 h-16 rounded-full object-cover shadow-inner" data-alt="Portrait of Carmen Flores, a dedicated 48-year-old Peruvian housekeeping professional smiling with confidence in a spotless living room, dressed in professional light green uniform attire with a neat apron." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtbdwmV-uY69-n-mGRKy5Wqf6BkurpCW2K4ucoTpd8XUMY-5zpKouRVEd7gSfXefmZCWB2tcMfOm1k85-Cq5o6p4aXqq8hgwNjAek0fZBhpkzYkhDYeb3e0lQTJHQ_w5gr8x_eOQ_LCrR8KQXLCZsvZQuM7wn6BPIaHyiUgV4T9-s6XTMcNe0s9vLxuCWC-FHnFrKLNHiGyGLQraa-rh2pBZ9A8wRuS8CFaR8INpH-"/>
+<span class="absolute bottom-0 right-0 w-4 h-4 bg-primary-fixed-dim rounded-full border-2 border-white" title="Disponible"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Carmen Flores</h3>
+<span class="font-price-display text-price-display text-primary whitespace-nowrap">S/ 20<span class="font-body-sm text-body-sm text-outline font-normal">/h</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Experta en Hogar, Planchado &amp; Ropa Delicada</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="material-symbols-outlined text-[18px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.85</span>
+<span class="font-body-sm text-body-sm text-outline">(210 servicios)</span>
+<span class="text-outline text-xs">•</span>
+<span class="font-body-sm text-body-sm text-outline">Surco (3.4 km)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-tertiary-fixed/40 text-on-tertiary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">verified_user</span> DNI PNP Validado
+        </span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">check_circle</span> Experta Planchado
+        </span>
+<span class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full">
+          Viernes y Sábados libres
+        </span>
+</div>
+<div class="flex gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded-xl font-label-lg text-label-lg shadow-sm active:bg-primary-container transition-colors flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span> Reservar con Carmen
+        </button>
+<button class="w-11 h-11 bg-surface-container text-on-surface-variant rounded-xl flex items-center justify-center shrink-0 active:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 6. Testimonios Recientes en Lima -->
+<section class="mt-space-lg flex flex-col">
+<div class="px-margin mb-3">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">forum</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Experiencias en Lima</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lo que dicen tus vecinas y vecinos</p>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar px-margin py-1">
+<!-- Testimonio 1 -->
+<div class="w-64 shrink-0 bg-surface-container-low rounded-2xl p-3.5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Hace 2 días</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            "Primera vez que uso una app para limpieza en Perú y la tranquilidad de ver su certificado policial es inigualable. Doña Rosa fue un 10."
+          </p>
+</div>
+<div class="flex items-center gap-2 mt-3 pt-2">
+<div class="w-7 h-7 rounded-full bg-secondary-container flex items-center justify-center text-secondary font-label-md text-label-md">
+            GC
+          </div>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface block truncate">Gonzalo Cornejo</span>
+<span class="font-label-sm text-label-sm text-outline block">Miraflores</span>
+</div>
+</div>
+</div>
+<!-- Testimonio 2 -->
+<div class="w-64 shrink-0 bg-surface-container-low rounded-2xl p-3.5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Ayer</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            "Pagué directo con Yape sin complicaciones. María Elena vino puntual y dejó la ropa planchada como de tintorería."
+          </p>
+</div>
+<div class="flex items-center gap-2 mt-3 pt-2">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-label-md text-label-md">
+            AL
+          </div>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface block truncate">Andrea Larrea</span>
+<span class="font-label-sm text-label-sm text-outline block">San Borja</span>
+</div>
+</div>
+</div>
+<!-- Testimonio 3 -->
+<div class="w-64 shrink-0 bg-surface-container-low rounded-2xl p-3.5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Hace 4 días</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            "Excelente servicio post-mudanza. Los pisos de parquet quedaron relucientes y las ventanas transparentes."
+          </p>
+</div>
+<div class="flex items-center gap-2 mt-3 pt-2">
+<div class="w-7 h-7 rounded-full bg-surface-variant flex items-center justify-center text-on-surface font-label-md text-label-md">
+            FP
+          </div>
+<div class="min-w-0">
+<span class="font-label-md text-label-md text-on-surface block truncate">Fabrizio Pacheco</span>
+<span class="font-label-sm text-label-sm text-outline block">Surco Chacarilla</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Métodos de pago locales aceptados (Trust footer) -->
+<section class="px-margin mt-space-lg mb-4">
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">payments</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Pagos 100% Seguros</span>
+<span class="font-body-sm text-body-sm text-outline">Paga con Yape, Plin o Tarjeta</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="bg-surface-container px-2 py-1 rounded-md font-label-sm text-label-sm text-on-surface-variant font-bold">YAPE</span>
+<span class="bg-surface-container px-2 py-1 rounded-md font-label-sm text-label-sm text-on-surface-variant font-bold">PLIN</span>
+<span class="bg-surface-container px-1.5 py-1 rounded-md font-label-sm text-label-sm text-on-surface-variant flex items-center">
+<span class="material-symbols-outlined text-[16px]">credit_card</span>
+</span>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Micro-interacción: Cambio dinámico de chips de distritos
+  document.querySelectorAll('section:first-of-type .no-scrollbar button').forEach(button => {
+    button.addEventListener('click', function() {
+      document.querySelectorAll('section:first-of-type .no-scrollbar button').forEach(b => {
+        b.className = 'bg-surface-container text-on-surface-variant px-3.5 py-1.5 rounded-full font-label-md text-label-md shrink-0 active:bg-surface-container-high transition-colors';
+      });
+      this.className = 'bg-primary text-on-primary px-3.5 py-1.5 rounded-full font-label-md text-label-md flex items-center gap-1 shrink-0 shadow-sm transition-transform active:scale-95';
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md"><div class="h-16 px-gutter-mobile flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] transition-colors gap-0.5 text-primary font-label-md" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="buscar-profesionales" href="#"><span class="material-symbols-outlined text-[24px]">group_search</span><span class="font-label-sm text-label-sm">Profesionales</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="reservas" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span><span class="font-label-sm text-label-sm">Reservas</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[44px] text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="mi-perfil" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm">Mi Perfil</span></a></div></nav></body></html>

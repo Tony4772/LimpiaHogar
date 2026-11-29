@@ -6,10 +6,10 @@ plugins {
 
 android {
     namespace = "pe.limpiahogar.app"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
-        applicationId = "pe.limpiahogar.app"
+        applicationId = "com.ebyzom.limpiahogar"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -42,10 +42,7 @@ android {
     buildFeatures {
         compose = true
     }
-}
-
-dependencies {
-    implementation(libs.androidx.core.ktx)
+    ementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.activity.compose)
@@ -58,3 +55,5 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     debugImplementation(libs.androidx.ui.tooling)
 }
+
+
